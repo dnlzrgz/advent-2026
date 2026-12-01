@@ -1,0 +1,4 @@
+/target
+# Puzzle inputs are personal and AoC asks not to share them
+/inputs/*
+!/inputs/.gitkeep
